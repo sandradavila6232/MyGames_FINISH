@@ -31,6 +31,7 @@ Bloodborne Game of The Year Edition
 Bloodstained Ritual of The Night
 Blue Fire
 Bound By Flame
+Bubsy 4D
 Bulletstorm Full Clip Edition
 Burnout Paradise Remastered
 Cat Quest
@@ -47,6 +48,7 @@ Crash Bandicoot N. Sane Trilogy
 Crash Team Racing Nitro Fueled
 Creepy Road
 Crisis Core Final Fantasy 7 Reunion
+Cult of The Lamb
 Cuphead Delicious Last Course
 Curse of The Sea Rats
 Cyberpunk 2077
@@ -85,6 +87,7 @@ DreadOut 2
 Dying Light Definitive Edition
 Dying Light 2 Stay Human
 Dysmantle
+EA Sports UFC
 EFootball PES 2027 Datapack 7.5
 Earthfall
 Elden Ring Nightreign
@@ -147,6 +150,7 @@ Jump Force
 Just Cause 3
 Just Cause 4
 Kingdom Come Deliverance Royal Edition
+Kingdom Hearts 3
 Kingdoms of Amalur Re-Reckoning
 Klonoa Phantasy Reverie Series
 Koa and The Five Pirates of Mara
@@ -237,7 +241,6 @@ Risen 3 Titan Lords Enhanced Edition
 River City Girls
 River City Girls 2
 River City Girls Zero
-Road Rage
 Road Redemption
 Rogue Legacy 2
 Rubber Bandits
@@ -303,7 +306,7 @@ The Forgotten City
 The Karate Kid Street Rumble
 The King of Fighters 2002 Unlimited Match
 The King of Fighters XIII Global Match
-The Last Guardian
+The Last Faith
 The Last of Us Remastered
 The Last of Us Part II
 The Last Stand Aftermath
@@ -324,6 +327,7 @@ The Thing Remastered
 The Touryst
 The Witcher 3 Wild Hunt Game of The Year Edition
 Thief
+Tiny Tinas Assault on Dragon Keep A Wonderlands One-shot Adventure
 Titeuf Mega Party
 Tom Clancys Ghost Recon Wildlands Ultimate Edition
 Tom Clancys Rainbow Six Siege
@@ -349,9 +353,7 @@ Watch Dogs Legion
 We Happy Few
 Werewolf The Apocalypse Earthblood
 Wife Quest
-Windbound
 Wo Long Fallen Dynasty
-Wonder Boy Asha in Monster World
 Wonder Boy The Dragons Trap
 World of Warriors
 World War Z Aftermath
